@@ -1,0 +1,4 @@
+Linha de comandos - Comandos basicos
+ls - lista os ficheiros e pastas da pasta atual
+cd - muda de pasta
+mkdir - cria um ficheiro
