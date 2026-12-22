@@ -1,4 +1,4 @@
-Guia de Git e GitHub – Lab_Inf LESI
+Guia de comandos Git e GitHub - Lab_Inf LESI
 
 Elementos do grupo:
 - Pedro Alves Cerejeira Fontes
