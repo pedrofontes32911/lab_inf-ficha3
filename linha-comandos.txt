@@ -2,3 +2,4 @@ Linha de comandos - Comandos basicos
 ls - lista os ficheiros e pastas da pasta atual
 cd - muda de pasta
 mkdir - cria uma pasta
+pwd - mostra o caminho da pasta atual
