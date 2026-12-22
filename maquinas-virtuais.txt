@@ -1,0 +1,3 @@
+lsb_release -a - mostra a versao do Ubuntu
+df -h - mostra o espaco livre nos discos
+free -h - mostra a memoria usada e livre
