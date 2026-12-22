@@ -6,4 +6,3 @@ Elementos do grupo:
 - José Alves
 - Carlos Silva
 - Ana Pereira
-Maria joana
